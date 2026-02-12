@@ -27,10 +27,6 @@ The Personal Habit Tracker helps users stay on track with their daily goals by g
     - [FR13: Create a reminder for a habit](https://github.com/andrew-7788/personal-habit-tracker/issues/15)
     - [FR14: Display reminders after login](https://github.com/andrew-7788/personal-habit-tracker/issues/16)
 
-# Functional Requirements (FR)
-
-# Non-functional Requirements (NFR)
-
 # Constraints
 
 # Prototype
