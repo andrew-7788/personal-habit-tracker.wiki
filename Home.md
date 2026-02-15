@@ -50,3 +50,30 @@ The Personal Habit Tracker helps users stay on track with their daily goals by g
 
 # Prioritization
 
+#### High Priority
+1. UC1: Manage User Account. All system data is linked per user, so user accounts need to come first.
+2. UC2: Manage Habits. After the user framework, habits make up the rest of the system.
+3. UC3: Log Daily Habits. The app's core function is logging habits.
+4. NFR1: Account Lockout. To protect against potential bad actors.
+5. NFR2: Password Hashing. An additional layer of identity protection.
+6. FR1: Register User
+7. FR2: Log in with credentials
+8. FR3: Create habit
+9. FR4: List all habits
+10. FR5: Delete a habit
+11. FR6: Log a habit entry
+12. FR7: View habit progress
+13. FR8: Log out of tracker
+14. FR11: List today's pending habits
+
+#### Medium Priority
+15. UC4: View Habit Progress
+16. FR9: Reset user password
+17. FR10: Edit a habit
+18. FR12: View habit log
+
+#### Low Priority
+19. UC5: Set Habit Reminders
+20. FR13: Create a reminder for a habit
+21. FR14: Display reminders after login
+
