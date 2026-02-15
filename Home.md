@@ -46,6 +46,7 @@ The Personal Habit Tracker helps users stay on track with their daily goals by g
 * You have to use dotnet latest version (10 currently)
 
 # Prototype
+<img width="999" height="584" alt="proto-draw" src="https://github.com/user-attachments/assets/27ec9bc5-8c1c-4ed4-ad3a-54d105e39483" />
 
 # Prioritization
 
