@@ -49,6 +49,7 @@ The Personal Habit Tracker helps users stay on track with their daily goals by g
 <img width="999" height="584" alt="proto-draw" src="https://github.com/user-attachments/assets/27ec9bc5-8c1c-4ed4-ad3a-54d105e39483" />
 
 # Prioritization
+Prioritization was built by looking at the project's high-level functions and their dependencies. A user account is needed to access the system, and all data and logging are tied to individual accounts, so identity management comes first. Habits come next since the rest of the system revolves around them. Then all other functions like progress views, editing, and reminders are built on top of that core.
 
 #### High Priority
 1. UC1: Manage User Account. All system data is linked per user, so user accounts need to come first.
