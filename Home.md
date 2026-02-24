@@ -85,6 +85,5 @@ Prioritization was built by looking at the project's high-level functions and th
 # UI Design
 
 # Architecture
-
-# 
+<img width="561" height="722" alt="Architecture-FINAL" src="https://github.com/user-attachments/assets/2ef18bee-b799-47f1-9f8f-d6d348777ba8" />
 
