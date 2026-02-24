@@ -81,6 +81,11 @@ Prioritization was built by looking at the project's high-level functions and th
 # Class Diagram
 
 # Activity Diagram
+<img width="736" height="642" alt="uc1-act" src="https://github.com/user-attachments/assets/a965b138-d319-478d-995e-c7da47a6e556" />
+<img width="895" height="592" alt="uc2-act" src="https://github.com/user-attachments/assets/3108f603-f750-461d-8b21-1a915d0ad629" />
+<img width="557" height="533" alt="uc3-act" src="https://github.com/user-attachments/assets/b0be0082-ff53-4db9-8896-115f32be8422" />
+<img width="417" height="421" alt="uc4-act" src="https://github.com/user-attachments/assets/0ff8b023-c313-4f76-870a-b232aeefbe8d" />
+<img width="515" height="430" alt="uc5-act" src="https://github.com/user-attachments/assets/1330d82a-87f8-42b8-b433-61b66a6cc9e6" />
 
 # UI Design
 
