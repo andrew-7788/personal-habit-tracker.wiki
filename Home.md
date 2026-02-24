@@ -89,6 +89,12 @@ Prioritization was built by looking at the project's high-level functions and th
 <img width="515" height="430" alt="uc5-act" src="https://github.com/user-attachments/assets/1330d82a-87f8-42b8-b433-61b66a6cc9e6" />
 
 # UI Design
+<img width="476" height="205" alt="GUI-1" src="https://github.com/user-attachments/assets/026a837d-8ee4-49c9-a49e-fae4317a8c0c" />
+<img width="478" height="382" alt="GUI-2" src="https://github.com/user-attachments/assets/82d0c4f9-815f-44f9-b285-0576c3093f36" />
+<img width="462" height="201" alt="GUI-3" src="https://github.com/user-attachments/assets/9dc32543-6547-44c5-935c-2779e3d88003" />
+<img width="462" height="301" alt="GUI-4" src="https://github.com/user-attachments/assets/f055724b-50e7-46b3-a9fd-e498926624d3" />
+<img width="461" height="186" alt="GUI-5" src="https://github.com/user-attachments/assets/ba64ce15-67a1-4377-aa6b-3119e06526bf" />
+<img width="463" height="187" alt="GUI-6" src="https://github.com/user-attachments/assets/7631bf45-18fc-496a-8d6e-596aa172d855" />
 
 # Architecture
 <img width="510" height="596" alt="Architecture-FINAL" src="https://github.com/user-attachments/assets/a184d1e2-fc57-483c-998d-3426292cd693" />
