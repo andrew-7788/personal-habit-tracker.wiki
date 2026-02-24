@@ -79,6 +79,7 @@ Prioritization was built by looking at the project's high-level functions and th
 21. FR14: Display reminders after login
 
 # Class Diagram
+<img width="746" height="532" alt="class-diag" src="https://github.com/user-attachments/assets/1cb58643-c35f-468d-a3c1-6c6d46c3997f" />
 
 # Activity Diagram
 <img width="736" height="642" alt="uc1-act" src="https://github.com/user-attachments/assets/a965b138-d319-478d-995e-c7da47a6e556" />
