@@ -78,3 +78,13 @@ Prioritization was built by looking at the project's high-level functions and th
 20. FR13: Create a reminder for a habit
 21. FR14: Display reminders after login
 
+# Class Diagram
+
+# Activity Diagram
+
+# UI Design
+
+# Architecture
+
+# 
+
